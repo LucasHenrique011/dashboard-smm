@@ -71,10 +71,17 @@ A pasta `projetos/` fica no scratchpad da sessão ou em `/home/user/dashboard-sm
 - Fonte "System": SF Pro não roda no Linux; usar Inter Display Bold como substituta.
 
 ### Som
-- Música: instrumental de 80 a 90 BPM. Fica baixa sob a voz ("volume 20" no CapCut, mix de cerca de −18 dB RMS) e tem um DROP no meio dos highlights (sobe para cerca de −6 dB RMS).
+- Música: instrumental de 80 a 90 BPM. Fica baixa sob a voz ("volume 20" no CapCut = música SOZINHA a cerca de −28 a −30 dB RMS, com a voz cerca de 12 dB acima; medir a margem voz − música em janelas de 50 ms: a mediana deve passar de 8 dB) e tem um DROP no meio dos highlights (sobe para cerca de −6 a −9 dB RMS).
+- AAC: em trechos muito comprimidos o encoder nativo do ffmpeg gera estalos; usar `-aac_coder fast` e limiter com teto de −2 dBFS.
 - Ele escolhe a música em alta no CapCut: SEMPRE entregar também uma versão sem música e a trilha separada.
 - FALA: NÃO picotar pausas curtas (< 0,4 s): soa robótico. Cortar só erros e pausas longas, com crossfade de 80 a 150 ms (acrossfade), nunca fade até o silêncio.
 - NUNCA colocar o corte de imagem exatamente na emenda da fala: usar J/L cut (a imagem troca um pouco antes ou um pouco depois). Ele reclamou: "corta o som a cada corte".
+
+## Checagens que o revisor pegou (formatura)
+- Flashes de fotógrafo de 1 quadro: congelar o quadro anterior (freezeframes).
+- Cinegrafista/fotógrafo no canto do quadro: se o recorte não resolve sem cortar rosto, trocar o take.
+- Não repetir a mesma turma ou fantasia 3 vezes na montagem.
+- Se a música tem um "break" (queda de cerca de 1 s), cortar a imagem nele e preencher com aplauso real do evento.
 
 ## Erros que já cometemos (não repetir)
 - Usar POV ou texto na tela quando ele pediu "sem legenda nenhuma".

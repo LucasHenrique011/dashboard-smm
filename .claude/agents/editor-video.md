@@ -31,7 +31,7 @@ Antes de tudo, leia `video/playbook.md` inteiro e os arquivos do projeto:
    - Gere também o `.srt`.
    - Se o Lucas pedir sem legenda, entregue sem (`NOSUB=1`).
 9. **Música**: a do pesquisador ou uma trilha original.
-   - Fica baixa sob a voz (cerca de −18 dB RMS no mix) e tem um drop no meio dos highlights.
+   - Fica baixa sob a voz (música sozinha a cerca de −28 dB RMS; voz cerca de 12 dB acima) e tem um drop no meio dos highlights.
    - Use `amix normalize=0` + `alimiter`.
 10. **Efeitos sonoros**: whoosh no flash e impacto no drop, sempre discretos.
 11. **Motions**: sobreponha os arquivos com alpha nos tempos do README.
