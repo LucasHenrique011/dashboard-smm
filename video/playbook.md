@@ -12,7 +12,10 @@ material bruto
 1. decupador ──────────► projetos/<nome>/decupagem.md + transcricao.json + folhas/
    │
    ├──► 2. pesquisador-broll ─► projetos/<nome>/pesquisa.md (b-roll, músicas em alta, referências)
-   ├──► 3. motion-designer ───► projetos/<nome>/motions/*.mov|mp4 (animações e textos animados)
+   ├──► 3a. planejador-motion ► projetos/<nome>/motion-plan.md ──► LUCAS APROVA (STATUS: APROVADO)
+   │         │
+   │         ▼
+   ├──► 3b. motion-designer ──► projetos/<nome>/motions/*.mov|mp4 (HyperFrames; só com o plano aprovado)
    │
    ▼
 4. editor-video ───────► projetos/<nome>/out/<nome>-vN.mp4 + trilha separada + legenda.srt
@@ -44,8 +47,14 @@ A pasta `projetos/` fica no scratchpad da sessão ou em `/home/user/dashboard-sm
 - NÃO usar grade de cinema (dessaturar, puxar para azul, vinheta, ruído). Ele reprovou: o tatame ficou azul-esverdeado e os cantos ficaram escuros.
 
 ### Enquadramento
-- Pouco zoom, planos abertos que dão contexto (palco com o público, plateia de pais, fila de crianças).
-- Zoom só para tirar algo realmente feio do quadro.
+- Planos abertos que dão contexto (palco com o público, plateia de pais, fila de crianças).
+- Não usar zoom para "consertar" o take: se precisa recortar muito, troque o take.
+
+### Câmera dinâmica (pedido do Lucas em 08/12/2026)
+- Ele quer zooms e movimentos de câmera dinâmicos: push-in lento em quem fala, punch-in na palavra-chave
+  e no beat, pull-out para revelar, pan acompanhando a ação, shake só em impacto.
+- 30 a 50% dos takes com movimento, sempre com ease e sincronizado com o beat ou a fala.
+- Receitas e limites estão no agente `editor-video` (seção "Zooms e movimentos de câmera").
 
 ### Estrutura de um Reels de evento
 1. Rosto de quem fala por cerca de 2 a 2,5 s (com voz).
@@ -104,3 +113,7 @@ A pasta `projetos/` fica no scratchpad da sessão ou em `/home/user/dashboard-sm
   - O download do modelo exige os hosts do Hugging Face liberados no ambiente.
 - Tremor: phase correlation entre frames, com passa-alta no deslocamento.
 - Folhas de contato: frames a 2 fps, 12 colunas, com o tempo escrito em cada quadro, para olhar com o Read.
+- HyperFrames (motions): `npm i hyperframes@0.10.22` numa pasta do scratchpad + `npx hyperframes skills update`
+  (as skills vão para `~/.claude/skills`). Sempre com `HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1`.
+  Testado no cloud: render 1080x1920 30 fps funcionando com o Chrome do sistema e o ffmpeg 6.1.
+  O ambiente é temporário: em sessão nova, instalar de novo.
