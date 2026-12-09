@@ -117,3 +117,8 @@ A pasta `projetos/` fica no scratchpad da sessão ou em `/home/user/dashboard-sm
   (as skills vão para `~/.claude/skills`). Sempre com `HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1`.
   Testado no cloud: render 1080x1920 30 fps funcionando com o Chrome do sistema e o ffmpeg 6.1.
   O ambiente é temporário: em sessão nova, instalar de novo.
+
+
+## Regra: b-roll e imagens de apoio (Lucas, 09/12)
+- Nunca usar b-roll de banco gratuito (Mixkit, Pexels, Pixabay, Coverr etc.) nos vídeos. Peça ao Lucas para enviar as imagens ou deixe o espaço livre para ele preencher.
+- Quando faltar imagem de apoio, só SUGIRA: trecho em segundos, o que mostrar e por que ajuda, em `imagens-de-apoio.md` do projeto.
